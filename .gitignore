@@ -1,0 +1,23 @@
+# colcon / ROS2 build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# local env / secrets — never commit
+.env
+*.env
+secrets/
+*.key
+*.pem

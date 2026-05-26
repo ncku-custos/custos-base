@@ -1,0 +1,28 @@
+# Git LFS — add the pattern BEFORE committing any matching binary. Anything
+# committed without the pattern in place stays in pack history until a rewrite.
+
+# rosbags
+*.bag    filter=lfs diff=lfs merge=lfs -text
+*.mcap   filter=lfs diff=lfs merge=lfs -text
+
+# simulation / USD
+*.usd    filter=lfs diff=lfs merge=lfs -text
+*.usda   filter=lfs diff=lfs merge=lfs -text
+*.usdc   filter=lfs diff=lfs merge=lfs -text
+*.usdz   filter=lfs diff=lfs merge=lfs -text
+
+# meshes
+*.stl    filter=lfs diff=lfs merge=lfs -text
+*.dae    filter=lfs diff=lfs merge=lfs -text
+*.obj    filter=lfs diff=lfs merge=lfs -text
+*.fbx    filter=lfs diff=lfs merge=lfs -text
+
+# point clouds
+*.pcd    filter=lfs diff=lfs merge=lfs -text
+*.ply    filter=lfs diff=lfs merge=lfs -text
+
+# model weights
+*.onnx   filter=lfs diff=lfs merge=lfs -text
+*.pt     filter=lfs diff=lfs merge=lfs -text
+*.engine filter=lfs diff=lfs merge=lfs -text
+*.trt    filter=lfs diff=lfs merge=lfs -text
